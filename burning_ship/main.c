@@ -68,9 +68,9 @@ void update_pixmap(double x_start, double x_stop, double y_start, double y_stop,
 				buffer[offset + 2] = (0) % 0xFF;
 
 				if (zx * zx + zy * zy > 4.0) {
-					buffer[offset + 0] = (i * 6) % 0xb6;
-					buffer[offset + 1] = (i * 6) % 0xc4;
-					buffer[offset + 2] = (i * 6) % 0x2e;
+					buffer[offset + 0] = (i * 3) % 0x07;
+					buffer[offset + 1] = (i * 0) % 0x56;
+					buffer[offset + 2] = (i * 3) % 0xFB;
 					break;
 				}
 
